@@ -1,1 +1,1 @@
-j![[Pasted image 20261202122019.png]]
+![[Pasted image 20261202122019.png]]
