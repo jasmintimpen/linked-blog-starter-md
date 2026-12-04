@@ -21,3 +21,4 @@ Zystitis
 dem pk keine angst machen, wenn unsicher nachfragen
 "gucken wir mal ob wir ihre angst etwas lösen können mit diesem gespräch"
 bisschen quatschen in der einleitung
+ICH- Botschaften
