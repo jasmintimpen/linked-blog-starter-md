@@ -1,3 +1,4 @@
+Elsevier buch auf clinical key
 ###### Definition
 Sturz: Ereignis, bei dem der Betroffene unbeabsichtigt auf dem Boden oder auf einer anderen tiefen Ebene auf kommt oder zu Fall kommt.
 Sturzprophylaxe: Maßnahmen, um stürzen und sturzbedingten Verletzungen vorzubeugen.
@@ -31,6 +32,15 @@ Extrensische Faktoren die zu einem Sturz führen können
 - offene schnürsenkel
 - rollstuhltransfer
 - falsche schuhe, kleidung
+
+nicht alle stürze sind verhinderbar, deshalb muss die verletzungsgefahr reduziert werden.
+- niedrige betthöhe
+- auffangmatten vor dem bett
+- sturzhelme
+
+keine FEM als sturzprophylaxe
+
+notrufsystem immer in der nähe
 ###### Ursache
 
 
