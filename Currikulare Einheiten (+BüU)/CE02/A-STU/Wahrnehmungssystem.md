@@ -8,4 +8,7 @@ Wahrnehmung ist individuell:
 - Aufmerksamkeit
 - Gewohnheiten
 - Gesundheit
-- 
+
+Warum ist das Wissen um Wahrnehmung wichtig
+- um andere Wahrnehmungen zu verstehen, zu akzeptieren und diese nachvollziehen zu können
+- Um Defizite zu erkennen
