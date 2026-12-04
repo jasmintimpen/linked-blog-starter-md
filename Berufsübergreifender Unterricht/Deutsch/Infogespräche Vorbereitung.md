@@ -16,6 +16,7 @@ Dekubitus
 Intertrigo
 Obstipation
 Zystitis
+Sturz
 
 #### lugtvk
 dem pk keine angst machen, wenn unsicher nachfragen
