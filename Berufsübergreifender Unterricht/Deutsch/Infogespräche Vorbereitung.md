@@ -5,3 +5,19 @@ evtl flyer oder so als einstieg
 Zettel -> vorbereitung und nachbereitung komplett weglassen
 DURCHFÜHRUNG einleitung und schluss wichtig für sturo, hauptteil ist prophylaxe
 
+#### Prophylaxen
+###### Mundprophylaxen:
+soor 
+parotitis
+parodontitis
+Herpes Labialis
+###### Andere:
+Dekubitus
+Intertrigo
+Obstipation
+Zystitis
+
+#### lugtvk
+dem pk keine angst machen, wenn unsicher nachfragen
+"gucken wir mal ob wir ihre angst etwas lösen können mit diesem gespräch"
+bisschen quatschen in der einleitung
