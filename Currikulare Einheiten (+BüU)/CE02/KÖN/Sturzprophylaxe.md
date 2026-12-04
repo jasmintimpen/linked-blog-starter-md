@@ -2,13 +2,43 @@
 Sturz: Ereignis, bei dem der Betroffene unbeabsichtigt auf dem Boden oder auf einer anderen tiefen Ebene auf kommt oder zu Fall kommt.
 Sturzprophylaxe: Maßnahmen, um stürzen und sturzbedingten Verletzungen vorzubeugen.
 
-Alle Personen ü60, die mehr als 3 Medikamente zu sich nehmen sind sturzgefährdet
-Erkrankungen des ZNS -> Epilepsie, Apoplex, 
-Gleichgewichtsstörungen 
-Herzerkrankungen
-Augenerkrankungen -> grauer o grüner star, dreckige Brille auch
+Interne Faktoren
+- Alle Personen ü60, die mehr als 3 Medikamente zu sich nehmen sind sturzgefährdet
+- Erkrankungen des ZNS -> Epilepsie, Apoplex, 
+- Gleichgewichtsstörungen 
+- Herzerkrankungen
+- Augenerkrankungen -> grauer o grüner star, dreckige Brille auch
+- Osteoporose
+- Rheuma
+- Arthrose
+- Diabetes
+- Thrombose, eher weniger
+- Herzinsuffizienz
+- MS - Multiple Sklerose
+- Halbseitenlähmung nach Apoplex (mit Beugekontraktur)
+
+Extrensische Faktoren die zu einem Sturz führen können
+- kein festes Schuhwerk
+- kabel aufm boden
+- Türschwellen
+- teppichkanten
+- haustiere
+- falsche hilfsmittel
+- Bordsteinkanten
+- treppen
+- schlechte lichtverhältnisse
+- Rollator falsch eingestellt
+- offene schnürsenkel
+- rollstuhltransfer
+- falsche schuhe, kleidung
 ###### Ursache
+
+
 ###### Risiko
-Alle Personen ü60, die mehr als 3 Medikamente zu sich nehmen
+
+
 ###### Symptome
+
+
 ###### Therapie
+Greifzange
