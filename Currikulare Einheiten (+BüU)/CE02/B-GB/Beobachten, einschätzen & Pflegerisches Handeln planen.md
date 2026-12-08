@@ -20,3 +20,235 @@ Größtes risiko sind hier die verdorbenen und schimmligen lebensmittel im kühl
 #### Schlafverhalten beobachten
 #### Maßnahmen zur Förderung des Schlafes gemeinsam planen
 #### Zusatzaufgabe
+# nope
+#### Aufgabe 1: Beeinträchtigung der Selbstversorgung erkennen
+
+###### Körperpflege
+
+Beobachtung:
+    Frau Miele wirkt gepflegt (Frisur, Nägel, Bluse), hat aber unangenehmen Körpergeruch.
+    Herr Miele riecht ebenfalls unangenehm.
+Risiken:
+    Hautinfektionen, Pilzbefall, Intertrigo in den Hautfalten
+    Soziale Ausgrenzung, Schamgefühl
+Fehlende Infos:
+    Wie oft und wie wird gewaschen?
+    Mobilität, Kognition, Sehvermögen
+    Hautzustand, Scham oder Ablehnung
+
+###### An- und Auskleiden
+
+Beobachtung: Frau Miele lehnt frische Kleidung ab, sie trägt dieselbe Bluse.
+Risiken:
+    Hautreizungen und Infektionen durch verschmutzte Kleidung
+    Geruch, Würdeverlust
+Fehlende Infos:
+    Kann sie sich selbst an- und ausziehen (Feinmotorik, Schmerzen)?
+    Bedeutung der Kleidung, biografische Hintergründe
+
+###### Ausscheidung
+
+Beobachtung: Herr Miele hat starken Juckreiz in der Leiste und fragt nach Hilfe.
+Risiken:
+    Hautschäden durch Kratzen, Infektion
+    Mögliche Inkontinenz oder Feuchtigkeit in den Hautfalten
+    Pilzinfektion (Leisten sind ein typischer Ort)
+Fehlende Infos:
+    Ausscheidungsverhalten, Kontinenz, Hilfsmittel
+    Hautbefund, Dauer des Juckreizes, ärztliche Abklärung
+
+###### Essen und Trinken
+
+Beobachtung:
+    Zahlreiche abgelaufene und schimmelige Lebensmittel im Kühlschrank
+    Zahnprothese von Herrn Miele wird nicht getragen
+Risiken:
+    Lebensmittelvergiftung, Magen-Darm-Infekte
+    Mangelernährung, Dehydration
+    Gewichtsverlust, Schwäche
+Fehlende Infos:
+    Wer kauft ein und kocht?
+    Gewicht, BMI, Appetit, Trinkmenge
+    Kau- und Schluckprobleme, Sehvermögen (Verfallsdatum lesen)
+
+###### Umgang mit Medikamenten
+
+Beobachtung: Herr Mieles Medikamente liegen im Kühlschrank zusammen mit der Zahnprothese.
+Risiken:
+    Wirkverlust durch falsche Lagerung
+    Einnahmefehler oder Vergessen
+    Verwechslungsgefahr, Hygieneprobleme
+Fehlende Infos:
+    Welche Medikamente, welche Lagerungsvorgaben?
+    Wer stellt die Medikamente bereit?
+    Medikamentenplan, ärztliche Verordnung
+    Kognition, Verständnis
+
+#### Aufgabe 2: Unterstützung bei der Körperpflege planen
+
+Ressourcen
+    Herr und Frau Miele sind bei Körperpflege teilweise selbstständig.
+    Selbst machen lassen, was möglich ist (z. B. Gesicht, Oberkörper), Hilfe nur ergänzend.
+    Begründung: Selbstständigkeit bleibt erhalten, Fähigkeiten gehen sonst verloren.
+Selbstständigkeit fördern
+    Anleiten statt übernehmen
+    Hilfsmittel bereitstellen
+    Begründung: Aktivierende Pflege stärkt Kompetenz und Selbstwertgefühl.
+Selbstbestimmung
+    Zeitpunkt, Reihenfolge und Produkte gemeinsam entscheiden
+    Ablehnung respektieren, Schamgefühl beachten (Intimsphäre schützen)
+    Begründung: Autonomie ist ein Grundrecht, so steigt auch die Akzeptanz.
+Hygiene
+    Hautfalten (Leiste, Bauch, unter der Brust) gründlich waschen und gut abtrocknen
+    Zahnprothese reinigen
+    Handschuhe und Händedesinfektion
+    Begründung: Feuchte Hautfalten fördern Pilze und Intertrigo, Infektionsprävention.
+Hautbeobachtung
+    Rötung, Hautschäden, Druckstellen, Pilzbefall
+    Leistenjuckreiz bei Herrn Miele
+    Dokumentieren und an Petra weitergeben
+    Begründung: Frühes Erkennen verhindert Komplikationen.
+
+#### Aufgabe 3: Selbstversorgung beim Kleiden fördern
+
+Mögliche Ursachen für die Ablehnung
+    Scham oder Angst vor Entblößung
+    Gewohnheit oder Bindung an die Kleidung (Bluse ist wichtig für ihr Selbstbild)
+    Kognitive Einschränkung (kein Problembewusstsein)
+    Schmerzen oder Bewegungseinschränkung beim Umziehen
+    Wunsch nach Selbstbestimmung, Ablehnung von Fremdbestimmung
+    Mangelndes Vertrauen zu mir als neuer Auszubildender
+Professionelle Reaktion
+    Ablehnung ruhig akzeptieren, nicht drängen oder bewerten
+    Vertrauen aufbauen, Gespräch suchen
+    Behutsam nach Gründen fragen
+    Alternativen anbieten (andere Bluse, später erneut fragen, Teilwechsel)
+    Petra informieren, Beobachtung dokumentieren
+    Hygienische Notwendigkeit sachlich beraten
+Selbstbestimmung berücksichtigen
+    Wahlmöglichkeiten lassen (Frau Miele wählt die Kleidung)
+    Zeit und Tempo selbst bestimmen lassen
+    Privatsphäre wahren
+    Ablehnung respektieren, Bedenken beraten, bei Gefährdung Rücksprache im Team
+
+#### Aufgabe 4: Risiken bei Ernährung und Flüssigkeitsaufnahme
+
+Gesundheitliche Risiken
+    Lebensmittelvergiftung durch verdorbene und schimmelige Lebensmittel
+    Mangelernährung, ungewollter Gewichtsverlust
+    Dehydration (Verwirrtheit, Kreislaufprobleme, Sturzgefahr)
+    Geschwächte Abwehr, Infektanfälligkeit
+Beobachtungen bei Nahrungs- und Flüssigkeitsaufnahme
+    Was und wie viel wird gegessen und getrunken (ggf. Trinkprotokoll)?
+    Appetit, Kau- und Schluckvermögen
+    Zubereitung und Einkaufen, Vorrat im Kühlschrank
+    Gewicht regelmäßig kontrollieren
+    Allgemeinzustand, Stimmung
+Anzeichen
+    Mangelernährung:
+        Gewichtsverlust, lockere Kleidung, Müdigkeit
+        Muskelabbau, schlechte Wundheilung
+        Appetitlosigkeit
+    Dehydration:
+        Trockene Haut und Schleimhäute, stehende Hautfalten
+        Dunkler, konzentrierter Urin, wenig Urin
+        Verwirrtheit, Schwindel, Kopfschmerzen
+        Eingefallene Augen
+
+#### Aufgabe 5: Aspirationsrisiko einschätzen
+
+Warum fehlende Zahnprothese die Nahrungsaufnahme beeinflusst
+    Nahrung wird schlecht zerkleinert, Kauen fällt schwer
+    Größere Bissen, Verschlucken wahrscheinlicher
+    Weniger Appetit und Genuss, Auswahl wird eingeschränkt (weiche Kost)
+    Risiko für Mangelernährung
+Beobachtungen, die auf Aspirationsrisiko hinweisen
+    Husten beim Essen oder Trinken, Verschlucken
+    Feuchte, gurgelnde oder heisere Stimme
+    Essensreste im Mund
+    Atemnot, Fieber oder Lungenentzündung nach dem Essen
+    Sehr langsames Essen, Meiden bestimmter Speisen
+Pflegerische Maßnahmen
+    Prothese einsetzen, sauber halten, trocken lagern
+    Aufrechte Sitzposition beim Essen und danach
+    Kleine Bissen, langsames Essen, nicht ablenken
+    Angepasste Kost (weich, püriert) in Absprache
+    Bei Auffälligkeiten Arzt oder Logopäden einbeziehen
+    Mundpflege nach dem Essen
+
+#### Aufgabe 6: Schlafverhalten beobachten (mindestens 6 Schwerpunkte)
+
+Ein- und Durchschlafen
+    Herr Miele schläft unruhig und steht mehrmals auf, Frau Miele kann kaum schlafen.
+    Bedeutung: Zeigt Schlafstörung, die Gesundheit und Wohlbefinden beeinträchtigt.
+Schlafdauer
+    Frau Miele schläft teils nur 2 bis 3 Stunden.
+    Bedeutung: Dauerhafter Schlafmangel führt zu Erschöpfung, Gereiztheit, Konzentrations- und Sturzrisiko.
+Nächtliche Toilettengänge
+    Herr Miele muss nachts mehrmals zur Toilette.
+    Bedeutung: Unterbricht den Schlaf, erhöht Sturzgefahr; mögliche Ursache abklären (Trinkmenge, Erkrankung).
+Schmerzen oder Juckreiz
+    Leistenjuckreiz hält Herrn Miele wach.
+    Bedeutung: Körperliche Ursache für den gestörten Schlaf, behandelbar.
+Tagesschläfrigkeit
+    Herr Miele schläft tagsüber im Sessel, Frau Miele ist müde und erschöpft.
+    Bedeutung: Gestörter Tag-Nacht-Rhythmus, Folge der schlechten Nächte.
+Orientierung in der Nacht
+    Herr Miele verwechselt Tag und Nacht, läuft durch die Wohnung.
+    Bedeutung: Mögliche kognitive Veränderung oder Verwirrtheit, Sturz- und Verletzungsgefahr.
+Belastung der Angehörigen
+    Frau Miele ist erschöpft, gereizt und müde.
+    Bedeutung: Pflegende Angehörige können selbst krank werden, die Versorgung ist gefährdet.
+Schlafumgebung
+    Licht, Lärm, Temperatur, Bett und Matratze
+    Bedeutung: Ungünstige Umgebung stört den Schlaf, lässt sich leicht verbessern.
+
+#### Aufgabe 7: Maßnahmen zur Förderung des Schlafes (mindestens 6)
+
+Wünsche und Gewohnheiten erfragen
+    Gewohnte Schlafzeiten, Rituale, Lieblingsgetränk am Abend
+    Begründung: Maßnahmen, die zur Biografie passen, werden eher angenommen.
+Schlafhygiene
+    Feste Zeiten, Abendritual, kein Koffein, keine schweren Mahlzeiten am Abend
+    Begründung: Stabilisiert den Schlaf-Wach-Rhythmus.
+Aktivierung tagsüber
+    Spaziergang, Tageslicht, Beschäftigung, kurzes Mittagsschlafen begrenzen
+    Begründung: Weniger Tagesschlaf, mehr Schlafdruck am Abend, Ressourcen von Herrn Miele nutzen.
+Nächtlicher Harndrang
+    Abends weniger, tagsüber ausreichend trinken
+    Toilette gut erreichbar, Nachtlicht, Stolperfallen beseitigen
+    Ärztliche Abklärung der Ursache
+    Begründung: Weniger Unterbrechungen, Sturzprophylaxe.
+Juckreiz
+    Hautpflege, Hautfalten trocken halten, atmungsaktive Kleidung
+    Ärztliche Abklärung (z. B. Pilz)
+    Begründung: Beseitigung der Ursache verbessert den Schlaf.
+Entlastung für Frau Miele
+    Beratung zu Pflegedienst, Tagespflege, Angehörigengruppe
+    Gegebenenfalls getrennte Schlafzimmer besprechen
+    Begründung: Ihr Schlafmangel gefährdet ihre Gesundheit und die gemeinsame Versorgung.
+Schlafumgebung gestalten
+    Ruhig, dunkel, angenehm temperiert (ca. 18 °C), bequemes Bett
+    Begründung: Gute Umgebung fördert Ein- und Durchschlafen.
+Gemeinsame Planung
+    Die Mieles entscheiden mit, Plan regelmäßig überprüfen
+    Begründung: Selbstbestimmung und Akzeptanz.
+
+#### Zusatzaufgabe: „Eine gute Pflege erkennt man daran, dass die Körperpflege durchgeführt wurde.“
+
+Stellung: Die Aussage ist zu einseitig, ich stimme nicht zu.
+Begründung am Fall Miele:
+    Frau Miele wirkt gepflegt und riecht trotzdem unangenehm.
+    Probleme wie verdorbene Lebensmittel, falsche Lagerung von Medikamenten, Schlafstörungen und Juckreiz bemerkt man nicht durch das reine Durchführen der Körperpflege.
+Beobachtung
+    Veränderungen und Risiken früh erkennen
+    Grundlage für passende Maßnahmen
+Beratung
+    Hygiene, Ernährung, Medikamente, Schlaf
+    Pflegekunden und Angehörige befähigen
+Gesundheitsförderung
+    Vorbeugen von Dehydration, Infektionen, Stürzen, Mangelernährung
+Erhalt der Selbstständigkeit
+    Ressourcen fördern, nicht alles abnehmen
+    Selbstbestimmung wahren
+Fazit: Professionelle Pflege sichert Gesundheit, Würde und Selbstbestimmung und geht über die Körperpflege hinaus.
