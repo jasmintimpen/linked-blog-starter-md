@@ -15,6 +15,29 @@
 - Die Schwester war der Kirche und dem Pfarrer untergeordnet und konnte deshalb wenig selbstständig entscheiden.
 - Insgesamt: Pflege war aufopfernde, religiös begründete Fürsorge, bei der der Patient eher passiv versorgt wurde
 ###### Veränderte Aufgaben und Erwartungen an eine Pflegekraft
-größter unterschied: die pflege ist kein kirchenberuf mehr, und die heutige Ausbildung kann auch von Männern absolviert werden. 
+- Hauptaufgabe: Versorgen und Betreuen von Menschen aller Altersgruppen und in allen Lebenslagen, ob krank oder gesund
+- Gesundheit fördern und Krankheiten vorbeugen (Prävention)
+- Versorgung und Betreuung kranker, behinderter und sterbender Menschen
+- Eigenverantwortliches Arbeiten, aber auch im Team mit anderen Berufsgruppen (interprofessionell)
+- Pflegeprozess: planen, durchführen, dokumentieren und anpassen
+- Austausch im Team, zum Beispiel bei Übergaben und Visiten
+- Individuelle Situation der Person und ihrer Angehörigen kennen und sie einbeziehen
+- Wissenschaftlich belegtes Wissen auf konkrete Situationen anwenden
+- Eigenes Handeln reflektieren und Verantwortung übernehmen
+- Autonomie und Würde achten, Partizipation ermöglichen, ethisch handeln
+- Interessen und Bedürfnisse der Pflegebedürftigen vertreten (Advocacy) und für eine sichere Umgebung sorgen
+- Arbeit in Schichten (Früh-, Spät- und Nachtschicht), also mit geregelten Dienstzeiten
+- Mit sozialer und emotionaler Belastung umgehen, Selbstfürsorge als Teil des Berufs
+- Weiterbildung, Mitwirken an der Weiterentwicklung des pflegerischen Wissens (Pflegewissenschaft, Forschung)
+- Mitwirken in der Gesundheitspolitik und im Management des Gesundheitswesens
+
 ###### heutiges Pflegeverständnis
+- Damals war Pflege ein christlicher Dienst am Mitmenschen. Heute ist Pflege ein Beruf, den man in einer Ausbildung lernt. Man arbeitet aus Idealismus ("Ich will Menschen helfen"), aber auch, um sich den Lebensunterhalt zu verdienen.
+- Damals war Pflege eine Lebensaufgabe ohne Dienstzeiten und Freizeit, und das Mutterhaus hat die Schwester versorgt. Heute arbeiten Pflegende in Schichten (Früh-, Spät- und Nachtschicht) und sichern sich selbst ab. Selbstfürsorge gehört zum Beruf dazu.
+- Damals kümmerte sich die Schwester um Körper und Seele. Heute wird der Mensch auch ganzheitlich gesehen: Es geht um seine körperlichen, psychischen, emotionalen und kognitiven Ressourcen, und seine Angehörigen werden mit einbezogen.
+- Damals wurden die Patienten bevormundet und blieben abhängig. Heute stehen Selbstbestimmung und Würde im Mittelpunkt. Die Menschen werden in Entscheidungen einbezogen und so unterstützt, dass sie ihr Leben möglichst selbstständig führen können.
+- Damals gab es nur die Versorgung der Kranken. Heute gehören auch Gesundheitsförderung und Vorbeugung von Krankheiten dazu, und Pflegende vertreten die Interessen der Menschen, die sie pflegen.
+- Damals war die Schwester dem Pfarrer untergeordnet. Heute arbeiten Pflegende eigenverantwortlich und im Team mit anderen Berufsgruppen.
+- Damals wurde nach Glauben und Treue gepflegt. Heute beruht Pflege auf wissenschaftlichem Wissen. Pflegende denken über ihr Handeln nach und bilden sich weiter, und die Pflege entwickelt sich selbst zur Wissenschaft.
+- Insgesamt: Damals war Pflege aufopfernde Fürsorge, bei der der Patient passiv versorgt wurde. Heute ist Pflege ein Beruf mit gesellschaftlichem Auftrag, bei dem der Mensch mitentscheiden darf.
 ###### Persönliches Berufsverständnis
