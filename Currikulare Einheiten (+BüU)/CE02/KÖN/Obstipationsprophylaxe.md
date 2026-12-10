@@ -13,7 +13,7 @@ Was macht eine toilette akzeptabel
 - Lichtverhältnisse
 - Toilettenbürste
 - Mülleimer und Hygienebeutel
-- Optimal wären immmer kostenlose Periodenprodukte
+- Optimal wären immer kostenlose Periodenprodukte
 - Gute Belüftung
 
 Kann Hinweis auf Darmerkrankung oder psychische Erkrankung sein (z.B. Depression)
