@@ -7,7 +7,7 @@ es besteht de gefahr einer aufsteigenden infektion mit pyelonephritis (Nierenbec
 (Niemals bei zystitis weniger trinken!!)
 vei männern eher elten, es sei denn es liegt eien vergrößerung der prostata vor, dann sollte man raten sich beim urinieren hinzusetzen
 
-##### Verschiedene foremn der zystitis
+##### Verschiedene formen der zystitis
 - bakterielle infektion
 - abwehrschwäche
 - unsauberkeit, mangelnde intimhygiene, stuhlinkontinenz
