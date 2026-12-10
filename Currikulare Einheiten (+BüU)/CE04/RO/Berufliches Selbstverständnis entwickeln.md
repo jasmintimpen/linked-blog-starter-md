@@ -41,3 +41,12 @@
 - Damals wurde nach Glauben und Treue gepflegt. Heute beruht Pflege auf wissenschaftlichem Wissen. Pflegende denken über ihr Handeln nach und bilden sich weiter, und die Pflege entwickelt sich selbst zur Wissenschaft.
 - Insgesamt: Damals war Pflege aufopfernde Fürsorge, bei der der Patient passiv versorgt wurde. Heute ist Pflege ein Beruf mit gesellschaftlichem Auftrag, bei dem der Mensch mitentscheiden darf.
 ###### Persönliches Berufsverständnis
+- Pflege ist für mich ein sehr wichtiger Beruf. Ohne gute Pflege kann auch der beste Arzt seine Patienten nicht gut heilen. Das gilt auch für die Altenpflege und die ambulante Pflege, die ebenfalls sehr wichtig für die Gesellschaft sind.
+- Ich möchte, dass es meinen Patienten und jedem Menschen gut geht. Wenn es jemandem nicht gut geht, will ich etwas dagegen tun, und ich freue mich, wenn ich dazu beitragen konnte, auch wenn es nur etwas Kleines war.
+- Ich behandle jeden Patienten gleich und trotzdem individuell angepasst und kommuniziere so mit ihm, wie er es braucht. Das ändert sich auch nicht, wenn ein Patient mich oder Kollegen schlecht behandelt oder "schwierig" ist. Je mehr ich über einen Patienten weiß, desto besser kann ich ihn pflegen.
+- Ich frage immer, was ich dem Patienten noch Gutes tun kann, bevor ich das Zimmer verlasse, und schaue selbst, was ich tun kann. Dafür habe ich schon oft gutes Feedback von Patienten bekommen.
+- Ich übernehme schon viele Aufgaben selbstständig und nehme sie ernst. Ich lerne gerne Neues und schlage Dinge, die ich nicht weiß, zuhause oder in der Pause nach.
+- Ich habe noch oft Schwierigkeiten, mit Patienten zu reden und mich auszudrücken, zum Beispiel beim Smalltalk mit älteren Menschen. Daran möchte ich weiter arbeiten. Das laute Sprechen bei Schwerhörigen fällt mir nicht leicht, aber ich kann es.
+- Nachfragen fällt mir schwer, deshalb möchte ich lernen, öfter Fragen zu stellen, auch wenn auf Station wenig Zeit ist und die Examinierten wenig Zeit haben, mir Dinge zu zeigen.
+- Der Schichtdienst ist gewöhnungsbedürftig, aber ich habe geregelte Arbeitszeiten und bin nicht in ständiger Bereitschaft.
+- Nach der Ausbildung möchte ich Berufserfahrung sammeln und später eine Weiterbildung machen, um Patienten noch besser und auch in schwierigeren Situationen versorgen zu können.
