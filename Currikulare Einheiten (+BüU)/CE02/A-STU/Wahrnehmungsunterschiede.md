@@ -1,0 +1,4 @@
+- Reflexion
+- "Die Wahrheit" gibt es nicht
+- andere Wahrnehmungen "erfragen" und akzeptieren
+- Wir müssen gut beobachten können

@@ -21,3 +21,4 @@ Warum ist das Wissen um Wahrnehmung wichtig
 - zur Deprivationsprophylaxe
 
 Wirsing, "Psychologie für die Altenpflege" Basel 2013
+
