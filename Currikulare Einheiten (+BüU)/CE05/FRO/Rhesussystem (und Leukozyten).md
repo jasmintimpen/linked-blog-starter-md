@@ -8,4 +8,8 @@ Was heißt Rhesussystem? Was bedeutet das + oder - hinter der Blutgruppenbezeich
 
 Rhesussystem wurde bei Rhesusaffen entdeckt
 85% aller Menschen sind Rh+ (oder DD oder Dd), 15% Rh- (dd)
-Problematisch:
+Problematisch:[
+
+![Blutbild (Physiologie) - Medi Know](https://d2mswr3w1kdii9.cloudfront.net/images/differenzialblutbild.svg)
+
+2.118 × 2.3562.118 × 2.356](https://mediknow.io/article/blutbild-1)
