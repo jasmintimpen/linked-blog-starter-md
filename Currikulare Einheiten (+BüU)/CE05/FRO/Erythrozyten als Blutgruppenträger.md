@@ -18,6 +18,6 @@ Damit das eigene Blut nicht durch Antigen-Antikörper-Verbindungen verklumpt, en
 Das bedeutet:
 - Bei der Blutgruppe A enthält das Blut Antikörper gegen Blutgruppe B
 - Blutgruppe B zeichnet sich durch Antikörper gegen Blutgruppe A aus
-- Menschen mit der Blutgruppe 0haben in ihrem Blut sowohl Antikörper gegen Blutgruppe A als auch B
+- Menschen mit der Blutgruppe 0 haben in ihrem Blut sowohl Antikörper gegen Blutgruppe A als auch B
 - Bei der Blutgruppe AB sind keine Antikörper gegen Blutgruppe A oder B vorhanden
 Die Blutgruppen-Antikörper gehören zu den so genannten Immunglobulinen M (IgM). Sie sind das gesamte Leben im Blut vorhanden.
