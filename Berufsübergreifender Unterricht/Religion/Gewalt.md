@@ -30,5 +30,14 @@ wut enttäuschung trauer angst entsetzen resignation sorge
 - unberechenbar
 - Grobheit
 
-### gyddddb
-df
+### Textaufgaben
+#### Erfahrungen mit Gewaltsituationen
+srt
+#### Faktoren die respektloses/ aggressives Verhalten begünstigen
+sgb
+#### Anzeichen psychischer Gewalt bei Pflegebedürftigen 
+sb
+#### Mögliche Vorgehensweisen
+sfgb
+#### Warum Garanten- & Schweigepflicht abwiegen, bevor externe Stellen hinzugezogen werden
+sgfb
