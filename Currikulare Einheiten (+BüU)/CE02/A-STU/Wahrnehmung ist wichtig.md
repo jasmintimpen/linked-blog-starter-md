@@ -2,7 +2,8 @@ PFP
 	Reflexion
 	Pflegerisches Handeln
 	Fachliche Beobachtung
+	Selbstschutz
 PK
 	Sicherheit
-	Initialberührungen
-	Geistige Mobilität
+	Geistige Mobilität (z.B. Initialberührungen)
+	Selbstschutz
