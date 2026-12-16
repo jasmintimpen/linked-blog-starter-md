@@ -30,4 +30,8 @@ Was ist fachliche Beobachtung?
 	- messungen
 	- befragungen/gespräche
 	- assessments (lenken die beobachtung)
+	- standardisierte tests
 - eine bestimmte form wählen
+- austausch im team
+- Wiederholung-> entwicklung bemerken
+- struktur
